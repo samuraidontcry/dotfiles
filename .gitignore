@@ -1,0 +1,52 @@
+# ═══════════════════════════════════════════════════════════
+# Dotfiles .gitignore — безопасная синхронизация
+# ═══════════════════════════════════════════════════════════
+
+# 🔐 Секреты и ключи
+**/*.pem
+**/*.key
+**/id_*
+!id_*.pub
+**/ssh_config
+.gnupg/private-*
+.gnupg/*.key
+**/secrets.*
+
+# 🔐 Пароли и токены
+**/*password*
+**/*token*
+**/*secret*
+**/*credential*
+
+# 🗑️ Кэш и временные файлы
+.cache/
+.local/state/
+*.swp
+*.swo
+*~
+*.bak
+*.tmp
+
+# 🖥️ Система-специфичное
+.config/mimeapps.list
+.config/user-dirs.dirs
+.config/monitors.xml
+
+# 📦 Менеджеры пакетов
+.pacman/
+.yay/
+*.pacnew
+*.pacsave
+
+# 🐚 Fish-specific (не переносить)
+.config/fish/fish_history
+.config/fish/fish_variables.*
+
+# 🎮 Steam и игры
+.steam/
+.local/share/Steam/
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
